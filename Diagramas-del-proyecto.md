@@ -21,3 +21,7 @@
 
 ## Diagrama del patrón Bridge
 <img width="647" height="722" alt="image" src="https://github.com/user-attachments/assets/3233db5e-2268-4886-a99d-72e24f6160e7" />
+
+## Diagrama del patrón Adapter
+<img width="1340" height="816" alt="image" src="https://github.com/user-attachments/assets/0212a910-e587-4c28-8cc0-a4ab37e0535d" />
+

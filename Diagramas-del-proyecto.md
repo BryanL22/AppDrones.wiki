@@ -25,3 +25,7 @@
 ## Diagrama del patrón Adapter
 <img width="1340" height="816" alt="image" src="https://github.com/user-attachments/assets/0212a910-e587-4c28-8cc0-a4ab37e0535d" />
 
+## Diagrama del patron Composite 
+<img width="865" height="680" alt="PATRON COMPOSITE" src="https://github.com/user-attachments/assets/915165ca-155b-48ec-a522-4d65e48b3155" />
+
+

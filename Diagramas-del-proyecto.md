@@ -28,4 +28,6 @@
 ## Diagrama del patron Composite 
 <img width="865" height="680" alt="PATRON COMPOSITE" src="https://github.com/user-attachments/assets/915165ca-155b-48ec-a522-4d65e48b3155" />
 
+## Diagrama del patron Facade
+<img width="1319" height="765" alt="image" src="https://github.com/user-attachments/assets/05b68d1b-5111-4044-8ac2-f8fa619ad93a" />
 

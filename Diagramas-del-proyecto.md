@@ -31,3 +31,5 @@
 ## Diagrama del patron Facade
 <img width="1319" height="765" alt="image" src="https://github.com/user-attachments/assets/05b68d1b-5111-4044-8ac2-f8fa619ad93a" />
 
+## Diagrama del patron proxy 
+<img width="757" height="792" alt="PATRON PROXY" src="https://github.com/user-attachments/assets/a2166785-bf73-4c62-ae73-ebedd936f96e" />
